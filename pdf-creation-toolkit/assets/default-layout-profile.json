@@ -1,0 +1,46 @@
+{
+  "profile_name": "default-public-pdf",
+  "page": {
+    "page_size": "A4",
+    "orientation": "portrait",
+    "page_margin": "16mm 15mm"
+  },
+  "colors": {
+    "text": "#172033",
+    "muted": "#64748B",
+    "accent": "#2563EB",
+    "secondary": "#F97316",
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "border": "#E2E8F0"
+  },
+  "typography": {
+    "font_stack": "'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif",
+    "body_font_size": "10.5pt",
+    "line_height": 1.55,
+    "h1_font_size": "30pt",
+    "h2_font_size": "17pt",
+    "h3_font_size": "12pt",
+    "subtitle_font_size": "13pt"
+  },
+  "chrome": {
+    "header_left": "",
+    "header_right": "",
+    "footer_left": "PDF Creation Toolkit",
+    "footer_right": "page",
+    "header_footer_color": "#64748B",
+    "header_footer_font_size": "8pt"
+  },
+  "layout": {
+    "section_padding": "6mm",
+    "section_gap": "7mm",
+    "section_radius": "6px",
+    "paragraph_gap": "3.6mm",
+    "list_indent": "5mm",
+    "table_margin": "3mm 0 5mm",
+    "table_cell_padding": "2.5mm",
+    "table_header_font_size": "9pt",
+    "blockquote_padding": "4mm 5mm",
+    "blockquote_gap": "7mm"
+  }
+}

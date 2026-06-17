@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Creation Toolkit"
+  short_description: "Build polished HTML/CSS-based PDFs"
+  default_prompt: "Use $pdf-creation-toolkit to turn this content brief into a polished PDF package with build and QA steps."

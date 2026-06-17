@@ -1,0 +1,9 @@
+{
+  "title": "Operations Playbook",
+  "subtitle": "Neutral starter PDF",
+  "language": "en",
+  "notes": [
+    "Project-specific overrides go here.",
+    "Shared colors, typography, header/footer, and layout defaults live in layout_profile.json."
+  ]
+}
